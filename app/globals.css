@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+:root {
+  --cafe-bg: #faf7f2;
+  --cafe-surface: #ffffff;
+  --cafe-espresso: #2c1e16;
+  --cafe-roast: #4a3326;
+  --cafe-amber: #b45309;
+  --cafe-amber-light: #fef3c7;
+  --cafe-stone: #e7e0d6;
+}
+
+html,
+body {
+  background-color: var(--cafe-bg);
+  color: var(--cafe-espresso);
+  -webkit-tap-highlight-color: transparent;
+}
