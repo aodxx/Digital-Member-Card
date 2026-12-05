@@ -1,3 +1,5 @@
+ทางเข้า # https://digital-member-card.vercel.app/
+
 # Digital Member Card
 
 A digital membership card application built with Next.js, LINE LIFF, and Supabase.
