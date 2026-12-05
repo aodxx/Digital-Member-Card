@@ -2,11 +2,13 @@
 
 A digital membership card application built with Next.js, LINE LIFF, and Supabase.
 
-## Setup
+## Quick start
 
-1. Install dependencies with `npm install`.
-2. Copy `.env.example` to `.env.local` and replace every placeholder with your own values. Do not commit `.env.local` or publish service-role keys.
-3. Start the development server with `npm run dev`.
+1. Create the Supabase schema by running [`supabase/schema.sql`](supabase/schema.sql) in the Supabase SQL Editor.
+2. Copy `.env.example` to `.env.local` and replace every placeholder with your own values. Never commit `.env.local` or publish service-role keys.
+3. Install dependencies with `npm install`, then run `npm run dev`.
+
+See the complete Thai setup guide at [`docs/SETUP_TH.md`](docs/SETUP_TH.md) for Supabase, LINE LIFF, environment variables, deployment, and security notes.
 
 ## Environment variables
 
